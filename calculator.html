@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bill calculator | Bijli Buddy</title>
+<link rel="icon" href="assets/images/favicon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="loader"><img src="assets/images/logo.png" alt="Bijli Buddy logo"></div>
+<aside id="sidebar"></aside>
+<div class="page">
+  <header id="navbar"></header>
+  <main>
+<h1>Bill calculator</h1>
+<section class="card"><form id="form" class="form"><label>Days used<input id="days" type="number" required min="1" max="31"></label><label>Rate per unit (Rs)<input id="tariff" type="number" required min="0.01" step="0.01"></label><label>Additional charges (Rs)<input id="charges" type="number" required min="0" step="0.01"></label><button class="btn primary">Save calculation</button></form></section><section class="stats" id="stats" aria-live="polite"></section><section class="card"><h2>By appliance</h2><div class="scroll" id="list"></div><p><a href="appliances.html">Add, edit or delete appliances</a></p></section><p class="demo">This is an estimate, not an official bill. Real bills may include slabs, taxes, subsidies and other charges.</p>
+</main>
+  <footer><img src="assets/images/logo.png" alt=""> Bijli Buddy. Smart Electricity, Smarter Savings.</footer>
+</div>
+<button id="ai" aria-label="Ask Bijli Buddy AI"><img src="assets/images/logo.png" alt=""></button>
+<div id="toast" role="status"></div>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+<script src="js/data.js"></script>
+<script src="js/api.js"></script>
+<script src="js/calculator.js"></script>
+</body>
+</html>
