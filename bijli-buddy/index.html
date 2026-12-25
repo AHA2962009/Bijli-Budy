@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bijli Buddy | Smart Electricity, Smarter Savings</title>
+<link rel="icon" href="assets/images/favicon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="loader"><img src="assets/images/logo.png" alt="Bijli Buddy logo"></div>
+<aside id="sidebar"></aside>
+<div class="page">
+  <header id="navbar"></header>
+  <main>
+    <p class="demo">Demo data: schedules, appliances and tariff are samples, not K-Electric information.</p>
+    <section class="status" id="status">
+      <div>
+        <h1 id="statusText">Checking schedule…</h1>
+        <p id="nextText"></p>
+        <label for="area">Your area</label>
+        <input id="area" list="areas" autocomplete="off" placeholder="Search area">
+        <datalist id="areas"></datalist>
+      </div>
+      <div class="timer"><span id="countLabel">Starts in</span><strong id="countdown">--:--:--</strong></div>
+    </section>
+    <nav class="actions" id="actions" aria-label="Quick actions"></nav>
+    <section class="stats" id="stats" aria-label="Monthly estimates"></section>
+    <div class="charts">
+      <section class="card"><h2>Units by appliance</h2><div class="chart"><canvas id="bar" aria-label="Monthly units by appliance"></canvas></div></section>
+      <section class="card"><h2>Today’s outages</h2><ul id="today"></ul></section>
+    </div>
+  </main>
+  <footer><img src="assets/images/logo.png" alt=""> Bijli Buddy. Smart Electricity, Smarter Savings.</footer>
+</div>
+<button id="ai" aria-label="Ask Bijli Buddy AI"><img src="assets/images/logo.png" alt=""></button>
+<div id="toast" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+<script src="js/data.js"></script>
+<script src="js/api.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>
