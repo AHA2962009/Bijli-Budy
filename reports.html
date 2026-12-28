@@ -4,25 +4,25 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Outage reports | Bijli Buddy</title>
-<link rel="icon" href="assets/images/favicon.png">
-<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div id="loader"><img src="assets/images/logo.png" alt="Bijli Buddy logo"></div>
+<div id="loader"><img src="logo.png" alt="Bijli Buddy logo"></div>
 <aside id="sidebar"></aside>
 <div class="page">
   <header id="navbar"></header>
   <main>
 <h1>Community outage reports</h1><p>These are unverified reports from users, separate from the scheduled timings.</p><p id="note" role="status"></p><section class="card"><form id="form" class="form"><label>Area<select id="where" required></select></label><label>Outage started (Karachi time)<input id="start" type="datetime-local" required></label><label>Status<select id="state"><option value="out">Still out</option><option value="back">Power is back</option></select></label><label>Description (optional, no personal details)<input id="text" maxlength="200"></label><button class="btn primary" id="send">Report outage</button></form></section><section class="card"><h2>Recent reports</h2><ul id="list"></ul></section>
 </main>
-  <footer><img src="assets/images/logo.png" alt=""> Bijli Buddy. Smart Electricity, Smarter Savings.</footer>
+  <footer><img src="logo.png" alt=""> Bijli Buddy. Smart Electricity, Smarter Savings.</footer>
 </div>
-<button id="ai" aria-label="Ask Bijli Buddy AI"><img src="assets/images/logo.png" alt=""></button>
+<button id="ai" aria-label="Ask Bijli Buddy AI"><img src="logo.png" alt=""></button>
 <div id="toast" role="status"></div>
-<script src="js/config.js"></script>
-<script src="js/app.js"></script>
-<script src="js/data.js"></script>
-<script src="js/api.js"></script>
-<script src="js/reports.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+<script src="data.js"></script>
+<script src="api.js"></script>
+<script src="reports.js"></script>
 </body>
 </html>
